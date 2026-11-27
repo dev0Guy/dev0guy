@@ -12,12 +12,13 @@ I’m currently working on **Low level Systems**
 
 ### 🛠️ Languages and Tools
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="40" height="40"/>
-<img src="https://upload.wikimedia.org/wikipedia/he/0/05/Java_Logo.svg.png" width="20" height="40"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" width="40" height="40"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" height="40"/>
+<img src="https://cdn.iconscout.com/icon/free/png-256/free-typescript-icon-svg-download-png-1174965.png?f=webp" height="40"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/zig/zig-original.svg" height="40"/>
+<img src="https://upload.wikimedia.org/wikipedia/he/0/05/Java_Logo.svg.png" height="40"/>
 <img src="https://devicon-website.vercel.app/api/rust/plain.svg?color=%23D34444" width="40" height="40"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" width="40" height="40"/>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scala/scala-original.svg" width="40" height="40"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/zig/zig-original.svg" width="40" height="40"/>
 
 </div>
 
@@ -86,14 +87,16 @@ I’m currently working on **Low level Systems**
 
 
 
-### 📚 Books & Resources
+### 📚 Favorite Books
 <p align="center">
-<img align="center" src="https://m.media-amazon.com/images/I/61GNpAHFttL._AC_UF1000,1000_QL80_.jpg" alt="golang" height="60" width="50" />
-<img align="center" src="https://m.media-amazon.com/images/I/81Qkk87cTjS._AC_UF1000,1000_QL80_.jpg" alt="scala" height="60" width="50" />
-<img align="center" src="https://m.media-amazon.com/images/I/81faPYg2QCS._AC_UF1000,1000_QL80_.jpg" alt="python" height="60" width="50" />
+<img align="center" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwwOugpSTG7_XGw8aIIiHcZTseLiXkD2A8JMRwprsMEIUArrEm2I_Ej6kC&s=10" alt="golang" height="60" width="50" />
 <img align="center" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJG6c23QeEw7Y3Ok1mYKggrNX45tZoWrmjZg&s" alt="data" height="60" width="50" />
 <img align="center" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5yHOtm-qR6UegVhcql-0FLuuQpoCQUcUFkA&s" alt="java-microservices" height="60" width="50" />
-<img align="center" src="https://images.manning.com/278/348/resize/book/6/f8892a5-1093-4d6d-8d63-539ee64d7c15/Gustedt-HI.png" alt="modern-c" height="60" width="50" />
+ <!-- <img align="center" src="https://m.media-amazon.com/images/I/61GNpAHFttL._AC_UF1000,1000_QL80_.jpg" alt="golang" height="60" width="50" />
+<img align="center" src="https://m.media-amazon.com/images/I/81Qkk87cTjS._AC_UF1000,1000_QL80_.jpg" alt="scala" height="60" width="50" />
+<img align="center" src="https://m.media-amazon.com/images/I/81faPYg2QCS._AC_UF1000,1000_QL80_.jpg" alt="python" height="60" width="50" />
+
+<img align="center" src="https://images.manning.com/278/348/resize/book/6/f8892a5-1093-4d6d-8d63-539ee64d7c15/Gustedt-HI.png" alt="modern-c" height="60" width="50" /> -->
 </p>
 
 
